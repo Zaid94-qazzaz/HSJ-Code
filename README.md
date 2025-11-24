@@ -1,0 +1,1 @@
+This repository contains the implementation of PI-STGNN, a Physics-Informed Spatio-Temporal Graph Neural Network designed for station-level flood forecasting using multivariate hydrometeorological data. The model integrates spatial dependencies between monitoring stations and rainfall–runoff physical principles to improve predictive accuracy and interpretability.
